@@ -19,6 +19,7 @@ import com.example.meira_3tie_mobile.Home.pertemuan_4.FourthActivity
 import com.example.meira_3tie_mobile.Home.pertemuan_67.SeventhActivity
 import com.example.meira_3tie_mobile.Home.pertemuan_10.TenthActivity
 import com.example.meira_3tie_mobile.Home.pertemuan_11.EleventhActivity
+import com.example.meira_3tie_mobile.Home.pertemuan_14.FourteenthActivity
 import com.example.meira_3tie_mobile.Home.photo.PhotoAdapter
 import com.example.meira_3tie_mobile.databinding.FragmentHomeBinding
 
@@ -85,6 +86,10 @@ class HomeFragment : Fragment() {
             )
         }
 
+
+        binding.btnToFourteenth.setOnClickListener {
+            startActivity(Intent(requireContext(), FourteenthActivity::class.java))
+        }
 
         binding.btnLogout.setOnClickListener {
 

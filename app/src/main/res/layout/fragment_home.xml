@@ -102,6 +102,16 @@
                     android:textAllCaps="false"
                     android:backgroundTint="#3DAEFF" />
 
+                <Button
+                    android:id="@+id/btnToFourteenth"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill_horizontal"
+                    android:layout_margin="5dp"
+                    android:text="Pertemuan 14"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#8D65C5" />
             </GridLayout>
 
             <!-- CAT FACTS -->
